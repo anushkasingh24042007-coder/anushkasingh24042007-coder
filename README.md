@@ -94,3 +94,13 @@ A university admission management system built using Java and object-oriented pr
 
 <img src="https://komarev.com/ghpvc/?username=anushkasingh24042007-coder&color=blueviolet&style=for-the-badge" />
 
+## 🐍 My Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/anushkasingh24042007-coder/anushkasingh24042007-coder/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/anushkasingh24042007-coder/anushkasingh24042007-coder/output/github-snake.svg" />
+  </picture>
+</p>
+
