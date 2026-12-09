@@ -104,3 +104,34 @@ A university admission management system built using Java and object-oriented pr
   </picture>
 </p>
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anushkasingh24042007-coder&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anushkasingh24042007-coder&theme=tokyonight"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anushkasingh24042007-coder&theme=tokyonight&hide_border=true"/>
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anushkasingh24042007-coder&theme=tokyonight"/>
+</p>
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anushkasingh24042007-coder&color=blue&style=for-the-badge"/>
+</p>
+
+<p align="center">
+  ✨ Learning. Building. Growing. ✨
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=70B9F5&height=100&section=footer"/>
+
